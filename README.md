@@ -59,7 +59,5 @@ API_KEY="api key here"
 
 - **NFT Detail:** Explore detailed information about NFT collections, including their unique features and attributes.
 
-## Contributing
 
-We welcome contributions! If you want to contribute to NFT Explorer, please fork the repository and create a pull request. For major changes, please open an issue first to discuss the proposed changes.
 
